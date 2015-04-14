@@ -14,9 +14,9 @@ its package manager (npm) installed.  You can get them from [http://nodejs.org/]
 
 Clone the Farm Build Nutrient Calculator Prototype repository using [git](http://git-scm.com/):
 
-```git clone https://github.com/angular/farm-build-nutrient-calculator.git```
+```git clone https://github.com/FarmBuild/farmbuild-dairy-nutrient-calculator```
 
-```cd farm-build-nutrient-calculator```
+```cd farmbuild-dairy-nutrient-calculator```
 
 ### Install Dependencies
 
