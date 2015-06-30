@@ -44,20 +44,31 @@ To facilitate the integration of the various components, a standard data model o
 # Attributes description
 * `version`: Version number of the farmdata block. Use this attribute to maintain multiple versions of your farmdata.
 
-* `dateCreated`: Creation date of the farmdata block. This date is a string representation of the date in American English.
+* `dateCreated`: Creation date of the farmdata block. This date is a string representation of the date in American English. (Required)
 
-* `dateLastUpdated`: Last updated date of the farmdata block. Similar to `dateCreated`, it is a string representation of the date in American English.
+* `dateLastUpdated`: Last updated date of the farmdata block. Similar to `dateCreated`, it is a string representation of the date in American English. (Required)
 
-* `id`: Optional id value that can be used to link farmdata block with third party systems.
+* `id`: Optional id value that can be used to link farmdata block with third party systems. (Optional)
 
-* `name`: Farm's name. A string value that represents your farm name.
+* `name`: Farm's name. A string value that represents your farm name. (Required)
 
-* `area`: Farm's area. A JavaScript [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) that shows area of the farm. Value will be in the unit specified with `areaUnit` attribute. This area is derived from farmdata geometry and if farm's geometry is changed, area should be calculated and updated as well. If you use farmdata block in [webmapping](https://github.com/FarmBuild/farmbuild-web-mapping) component, this area will be updated by after changing farm geometry.
+* `area`: Farm's area. A JavaScript [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) that shows area of the farm. Value will be in the unit specified with `areaUnit` attribute. This area is derived from farmdata geometry and if farm's geometry is changed, area should be calculated and updated as well. If you use farmdata block in [webmapping](https://github.com/FarmBuild/farmbuild-web-mapping) component, this area will be updated by after changing farm geometry. (Required)
 
-* `areaUnit`: Area unit for farm's area. Default unit is hectare among FarmBuild components, if you use any other unit you to make sure to convert it back to hectare before passing to FarmBuild components that consume it.
+* `areaUnit`: Area unit for farm's area. Default unit is hectare among FarmBuild components, if you use any other unit you to make sure to convert it back to hectare before passing to FarmBuild components that consume it. (Required)
 
 * `geometry`: Farm geometry object. This a GeoJSON like object representing farm coordinates and data projection.
 geometry must have: 
-    * `type`: it can be '[Polygon](http://geojson.org/geojson-spec.html#id4)' or '[MultiPolygon](http://geojson.org/geojson-spec.html#id7)'.
-    * `crs`: CRS identifier string. definition that describe coordinates projection.
-    * `coordinates`: an array that represents farm coordinates data.
+    * `type`: it can be '[Polygon](http://geojson.org/geojson-spec.html#id4)' or '[MultiPolygon](http://geojson.org/geojson-spec.html#id7)'. (Required)
+    * `crs`: CRS identifier string. definition that describe coordinates projection. (Required)
+    * `coordinates`: an array that represents farm coordinates data. Here you can find list of [supported projections](https://github.com/FarmBuild/farmbuild-web-mapping/blob/master/src/projections/README.md). (Required)
+
+* `paddocks`: an array that represents farm paddocks, each paddock has following information:
+    * `name`: Name of paddock. This must be a unique name, if you have duplicate name your farmdata block would be invalid. (Required)
+    * `_id`: Unique identifier of this paddock, this property is used and managed by FarmBuild component to query paddock information. (Required)
+    * `geometry`: Paddock geometry object. This a GeoJSON like object representing farm coordinates and data projection.
+geometry must have: 
+        * `type`: it can be '[Polygon](http://geojson.org/geojson-spec.html#id4)' or '[MultiPolygon](http://geojson.org/geojson-spec.html#id7)'. (Required)
+        * `crs`: CRS identifier string. definition that describe coordinates projection. (Required)
+        * `coordinates`: an array that represents paddock coordinates data. Here you can find list of [supported projections](https://github.com/FarmBuild/farmbuild-web-mapping/blob/master/src/projections/README.md). (Required)
+
+* `paddockGroups`: an array that represents paddock groups, each group has following informations:
