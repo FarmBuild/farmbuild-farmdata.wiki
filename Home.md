@@ -1,4 +1,4 @@
-# What is farmdata block?
+# What is FarmData block?
 FarmData provides a standard data format which is understood by FarmBuild components.
 
 The FarmBuild components, including the web services and the Javascript based API sample code, deal with a common view of a farm comprising one or more paddocks and these paddocks optionally grouped into paddock groups. The farm itself and the paddocks are each represented by a polygon, along with a name, area and possibly other information. There are a number of examples of farm data blocks in the FarmBuild GitHub repositories, such as [this one](https://github.com/FarmBuild/farmbuild-farmdata/blob/master/examples/susan-farm-final-example.json).
