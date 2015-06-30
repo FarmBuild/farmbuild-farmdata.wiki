@@ -56,7 +56,7 @@ To facilitate the integration of the various components, a standard data model o
 
 * `areaUnit`: Area unit for farm's area value. Default unit among FarmBuild components is "hectare", if you are using any other unit you need to make sure to convert it back to hectare before passing to FarmBuild component which consumes it. (Required)
 
-* `geometry`: Farm geometry object. This a GeoJSON like object representing farm coordinates and data projection.
+* `geometry`: Farm geometry object. This is a GeoJSON like object representing farm coordinates and data projection.
 geometry must have: 
     * `type`: it can be '[Polygon](http://geojson.org/geojson-spec.html#id4)' or '[MultiPolygon](http://geojson.org/geojson-spec.html#id7)'. (Required)
     * `crs`: CRS identifier string. definition that describe coordinates projection. (Required)
@@ -65,7 +65,7 @@ geometry must have:
 * `paddocks`: an array that represents farm paddocks, each paddock has following information:
     * `name`: Name of paddock. This must be a unique name, if you have duplicate name your farmdata block would be invalid. (Required)
     * `_id`: Unique identifier of this paddock, this property is used and managed by FarmBuild component to query paddock information. (Required)
-    * `geometry`: Paddock geometry object. This a GeoJSON like object representing farm coordinates and data projection.
+    * `geometry`: Paddock geometry object. This is a GeoJSON like object representing farm coordinates and data projection.
 geometry must have: 
         * `type`: Geometry type of paddock. It can be '[Polygon](http://geojson.org/geojson-spec.html#id4)' or '[MultiPolygon](http://geojson.org/geojson-spec.html#id7)'. (Required)
         * `crs`: CRS identifier string. definition that describe coordinates projection. (Required)
