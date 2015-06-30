@@ -43,12 +43,19 @@ To facilitate the integration of the various components, a standard data model o
 
 # Attributes description
 * `version`: Version number of the farmdata block. Use this attribute to maintain multiple versions of your farmdata.
+
 * `dateCreated`: Creation date of the farmdata block. This date is a string representation of the date in American English.
+
 * `dateLastUpdated`: Last updated date of the farmdata block. Similar to `dateCreated`, it is a string representation of the date in American English.
+
 * `id`: Optional id value that can be used to link farmdata block with third party systems.
+
 * `name`: Farm's name. A string value that represents your farm name.
+
 * `area`: Farm's area. A JavaScript [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) that shows area of the farm. Value will be in the unit specified with `areaUnit` attribute. This area is derived from farmdata geometry and if farm's geometry is changed, area should be calculated and updated as well. If you use farmdata block in [webmapping](https://github.com/FarmBuild/farmbuild-web-mapping) component, this area will be updated by after changing farm geometry.
+
 * `areaUnit`: Area unit for farm's area. Default unit is hectare among FarmBuild components, if you use any other unit you to make sure to convert it back to hectare before passing to FarmBuild components that consume it.
+
 * `geometry`: Farm geometry object. This a GeoJSON like object representing farm coordinates and data projection.
 geometry must have: 
     * `type`: it can be '[Polygon](http://geojson.org/geojson-spec.html#id4)' or '[MultiPolygon](http://geojson.org/geojson-spec.html#id7)'.
