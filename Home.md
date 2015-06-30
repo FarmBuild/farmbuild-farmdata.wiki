@@ -73,4 +73,4 @@ geometry must have:
 
 * `paddockGroups`: an array that represents paddock groups, each group has following informations:
     * `name`: Name of this group. This should be unique between groups. (Required)
-    * `paddocks`: An array which represents paddocks in this group. Values are paddock names.
+    * `paddocks`: An array which represents paddocks in this group. Items are paddock names in this group.
