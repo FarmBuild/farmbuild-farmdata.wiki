@@ -42,17 +42,17 @@ To facilitate the integration of the various components, a standard data model o
 ```
 
 # Attributes description
-* `version`: Version number of the farmdata block. Use this attribute to maintain multiple versions of your farmdata.
+* `version`: Version number of the FarmData. Use this attribute to maintain multiple versions of your FarmData.
 
-* `dateCreated`: Creation date of the farmdata block. This date is a string representation of the date in American English. (Required)
+* `dateCreated`: Creation date of the FarmData. This date is a string representation of the date in American English. (Required)
 
-* `dateLastUpdated`: Last updated date of the farmdata block. Similar to `dateCreated`, it is a string representation of the date in American English. (Required)
+* `dateLastUpdated`: Last updated date of the FarmData. Similar to `dateCreated`, it is a string representation of the date in American English. FarmBuild components update this date after applying any change to FarmData. (Required)
 
-* `id`: Optional id value that can be used to link farmdata block with third party systems. (Optional)
+* `id`: Optional id value that can be used to link FarmData block with third party systems. (Optional)
 
 * `name`: Farm's name. A string value that represents your farm name. (Required)
 
-* `area`: Farm's area. A JavaScript [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) that shows area of the farm. Value will be in the unit specified with `areaUnit` attribute. This area is derived from farmdata geometry and if farm's geometry is changed, area should be calculated and updated as well. If you use farmdata block in [webmapping](https://github.com/FarmBuild/farmbuild-web-mapping) component, this area will be updated after changing farm geometry. (Required)
+* `area`: Farm's area. A JavaScript [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) that shows area of the farm. Value will be in the unit specified with `areaUnit` attribute. This area is derived from FarmData geometry and if farm's geometry is changed, area should be calculated and updated as well. If you use FarmData in [webmapping](https://github.com/FarmBuild/farmbuild-web-mapping) component, this area will be updated after changing farm geometry. (Required)
 
 * `areaUnit`: Area unit for farm's area value. Default unit among FarmBuild components is "hectare", if you are using any other unit you need to make sure to convert it back to hectare before passing to FarmBuild component which consumes it. (Required)
 
