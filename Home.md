@@ -1,4 +1,4 @@
-# What is FarmData block?
+# What is FarmData?
 FarmData provides a standard data format which is understood by FarmBuild components.
 
 The FarmBuild components, including the web services and the Javascript based API sample code, deal with a common view of a farm comprising one or more paddocks and these paddocks optionally grouped into paddock groups. The farm itself and the paddocks are each represented by a polygon, along with a name, area and possibly other information. There are a number of examples of farm data blocks in the FarmBuild GitHub repositories, such as [this one](https://github.com/FarmBuild/farmbuild-farmdata/blob/master/examples/susan-farm-final-example.json).
@@ -67,8 +67,10 @@ geometry must have:
     * `_id`: Unique identifier of this paddock, this property is used and managed by FarmBuild component to query paddock information. (Required)
     * `geometry`: Paddock geometry object. This a GeoJSON like object representing farm coordinates and data projection.
 geometry must have: 
-        * `type`: it can be '[Polygon](http://geojson.org/geojson-spec.html#id4)' or '[MultiPolygon](http://geojson.org/geojson-spec.html#id7)'. (Required)
+        * `type`: Geometry type of paddock. It can be '[Polygon](http://geojson.org/geojson-spec.html#id4)' or '[MultiPolygon](http://geojson.org/geojson-spec.html#id7)'. (Required)
         * `crs`: CRS identifier string. definition that describe coordinates projection. (Required)
         * `coordinates`: an array that represents paddock coordinates data. Here you can find list of [supported projections](https://github.com/FarmBuild/farmbuild-web-mapping/blob/master/src/projections/README.md). (Required)
 
 * `paddockGroups`: an array that represents paddock groups, each group has following informations:
+    * `name`: Name of this group. This should be unique between groups. (Required)
+    * `paddocks`: An array which represents paddocks in this group. Values are paddock names.
