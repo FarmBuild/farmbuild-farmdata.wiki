@@ -54,7 +54,7 @@ To facilitate the integration of the various components, a standard data model o
 
 * `area`: Farm's area. A JavaScript [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) that shows area of the farm. Value will be in the unit specified with `areaUnit` attribute. This area is derived from farmdata geometry and if farm's geometry is changed, area should be calculated and updated as well. If you use farmdata block in [webmapping](https://github.com/FarmBuild/farmbuild-web-mapping) component, this area will be updated by after changing farm geometry. (Required)
 
-* `areaUnit`: Area unit for farm's area. Default unit is hectare among FarmBuild components, if you use any other unit you to make sure to convert it back to hectare before passing to FarmBuild components that consume it. (Required)
+* `areaUnit`: Area unit for farm's area value. Default unit among FarmBuild components is "hectare", if you are using any other unit you need to make sure to convert it back to hectare before passing to FarmBuild component which consumes it. (Required)
 
 * `geometry`: Farm geometry object. This a GeoJSON like object representing farm coordinates and data projection.
 geometry must have: 
