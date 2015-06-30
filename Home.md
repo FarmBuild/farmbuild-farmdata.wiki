@@ -59,5 +59,5 @@ To facilitate the integration of the various components, a standard data model o
 * `geometry`: Farm geometry object. This a GeoJSON like object representing farm coordinates and data projection.
 geometry must have: 
     * `type`: it can be '[Polygon](http://geojson.org/geojson-spec.html#id4)' or '[MultiPolygon](http://geojson.org/geojson-spec.html#id7)'.
-    * `crs`: definition that describe coordinates projection.
+    * `crs`: CRS identifier string. definition that describe coordinates projection.
     * `coordinates`: an array that represents farm coordinates data.
