@@ -1,4 +1,9 @@
+# What is farmdata block?
 FarmData provides a standard data format which is understood by FarmBuild components.
+
+The FarmBuild components, including the web services and the Javascript based API sample code, deal with a common view of a farm comprising one or more paddocks and these paddocks optionally grouped into paddock groups. The farm itself and the paddocks are each represented by a polygon, along with a name, area and possibly other information. There are a number of examples of farm data blocks in the FarmBuild GitHub repositories, such as [this one](https://github.com/FarmBuild/farmbuild-farmdata/blob/master/examples/susan-farm-final-example.json).
+
+To facilitate the integration of the various components, a standard data model of a farm has been developed as part of FarmBuild, to serve as the shared block of data to be created, used by and passed between the components. This farm data block is passed into web services or loaded into the Javascript APIs, the farm data is parsed and used by the service or API and any data generated is added into the farm data block, before it is passed back from the web service or exported out of the API.
 
 # FarmData structure:
 
@@ -42,4 +47,5 @@ FarmData provides a standard data format which is understood by FarmBuild compon
 * `dateLastUpdated`: Last updated date of the farmdata block. Similar to `dateCreated`, it is a string representation of the date in American English.
 * `id`: Optional id value that can be used to link farmdata block with third party systems.
 * `name`: Farm's name. A string value that represents your farm name.
-* `area`: Farm's area. A JavaScript [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) that shows area of the farm. Value will be in the unit specified with `areaUnit` attribute. This area is derived from farmdata geometry and if farm's geometry is changed, area should be calculated and updated as well.
+* `area`: Farm's area. A JavaScript [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) that shows area of the farm. Value will be in the unit specified with `areaUnit` attribute. This area is derived from farmdata geometry and if farm's geometry is changed, area should be calculated and updated as well. If you use farmdata block in [webmapping](https://github.com/FarmBuild/farmbuild-web-mapping) component, this area will be updated by after changing farm geometry.
+* `areaUnit`: Area unit for farm's area. Default unit is hectare among FarmBuild components, if you use any other unit you to make sure to convert it back to hectare before passing to FarmBuild components that consume it.
