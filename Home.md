@@ -1,7 +1,11 @@
 # What is FarmData?
-FarmData provides a standard data format which is understood by FarmBuild components.
+FarmData provides a standard data format which is used by FarmBuild modules.
 
-The FarmBuild components, including the web services and the Javascript based API sample code, deal with a common view of a farm comprising one or more paddocks and these paddocks optionally grouped into paddock groups. The farm itself and the paddocks are each represented by a polygon, along with a name, area and possibly other information. There are a number of examples of farm data blocks in the FarmBuild GitHub repositories, such as [this one](https://github.com/FarmBuild/farmbuild-farmdata/blob/master/examples/susan-farm-final-example.json).
+The FarmBuild modules, including the web services and the Javascript based API sample code, deal with a common view of a farm comprising one or more paddocks. These paddocks can be optionally grouped into paddock groups. 
+
+The farm itself and the paddocks are represented by a polygon, along with a name, area and possibly other information. 
+
+There are a number of examples of farm data blocks in the FarmBuild GitHub repositories, such as [this one](https://github.com/FarmBuild/farmbuild-farmdata/blob/master/examples/susan-farm-final-example.json).
 
 To facilitate the integration of the various components, a standard data model of a farm has been developed as part of FarmBuild, to serve as the shared block of data to be created, used by and passed between the components. This farm data block is passed into web services or loaded into the Javascript APIs, the farm data is parsed and used by the service or API and any data generated is added into the farm data block, before it is passed back from the web service or exported out of the API.
 
