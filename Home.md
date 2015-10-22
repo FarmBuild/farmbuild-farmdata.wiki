@@ -10,9 +10,9 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # What is FarmData?
-FarmData provides a standard data format which is used by FarmBuild modules.
+FarmData provides a standard data format which is used by FarmBuild components.
 
-The FarmBuild modules, including the web services and the Javascript based API sample code, deal with a common view of a farm comprising one or more paddocks. These paddocks can be optionally grouped into paddock groups. 
+The FarmBuild components, including the web services and the Javascript based API sample code, deal with a common view of a farm comprising one or more paddocks. These paddocks can be optionally grouped into paddock groups. 
 
 The farm itself and the paddocks are represented by a polygon, along with a name, area and possibly other information. 
 
@@ -56,7 +56,7 @@ To facilitate the integration of the various components, a standard data model o
 }
 ```
 
-# Attributes description
+# FarmBuild attributes description
 * `version`: Version number of the FarmData. Use this attribute to maintain multiple versions of your FarmData.
 
 * `dateCreated`: Creation date of the FarmData. This date is a string representation of the date in American English. (Required)
