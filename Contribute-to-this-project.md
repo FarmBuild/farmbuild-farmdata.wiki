@@ -1,3 +1,20 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Getting Started](#getting-started)
+  - [Prerequisites](#prerequisites)
+  - [Clone Farm Build Nutrient Calculator Prototype](#clone-farm-build-nutrient-calculator-prototype)
+  - [Install Dependencies](#install-dependencies)
+  - [Run the Application](#run-the-application)
+- [Testing](#testing)
+  - [Running Unit Tests](#running-unit-tests)
+  - [End to end testing](#end-to-end-testing)
+- [Continuous Integration](#continuous-integration)
+  - [Travis CI](#travis-ci)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Getting Started
 
 If you want to contribute to this project you need to clone the Farm Build Nutrient Calculator Prototype repository and follow the rest of this instruction.

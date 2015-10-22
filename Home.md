@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [What is FarmData?](#what-is-farmdata)
+- [FarmData structure:](#farmdata-structure)
+- [Attributes description](#attributes-description)
+- [Component specific information for FarmData](#component-specific-information-for-farmdata)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # What is FarmData?
 FarmData provides a standard data format which is used by FarmBuild modules.
 
